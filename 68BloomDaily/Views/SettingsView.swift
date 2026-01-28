@@ -53,7 +53,7 @@ struct SettingsView: View {
                     title: "Privacy Policy",
                     color: .bloomPrimary
                 ) {
-                    openURL("https://example.com/privacy-policy")
+                    openURL("https://www.termsfeed.com/live/0206c045-1f40-4895-bda3-2122c44fac4d")
                 }
                 
                 SettingsNavigationRow(
@@ -61,7 +61,7 @@ struct SettingsView: View {
                     title: "Terms of Service",
                     color: .bloomPrimary
                 ) {
-                    openURL("https://example.com/terms-of-service")
+                    openURL("https://www.termsfeed.com/live/648b5dfa-0135-44e7-a2e0-00d166ba8adc")
                 }
             } header: {
                 Text("Legal")
